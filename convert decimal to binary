@@ -1,0 +1,27 @@
+def decimalToBinary(n):
+
+    # special case for 0
+    if n == 0:
+        return "0"
+
+    binary = ""  # stores binary digits
+
+    # keep dividing until number becomes 0
+    while n > 0:
+
+        # remainder will be 0 or 1
+        remainder = n % 2
+
+        # add remainder at beginning
+        binary = str(remainder) + binary
+
+        # update number
+        n = n // 2
+
+    return binary
+
+
+# Example
+num = 13
+
+print(decimalToBinary(num))
